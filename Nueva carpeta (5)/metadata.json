@@ -1,0 +1,6 @@
+{
+  "name": "KORA — Moda, Maquillaje y Coleccionables",
+  "description": "Tienda en línea multi-categoría con ropa, maquillaje, sets LEGO, autos Hot Wheels y accesorios en un solo lugar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
